@@ -1,0 +1,370 @@
+<AllAnimations>
+  <animations>
+    <!-- ==================== DOOM IMP (926200 - 926211) ==================== -->
+    <ba n="doomImpDatasheet" f="30" ks="1" id="926200">
+      <bones><b id="0"><pos><p f="1" x="0" y="18" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_datasheet.png" /></items>
+    </ba>
+    <ba n="doomImpCorpse" f="30" ks="1" id="926201">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="2" sx="1" sy="1" r="0" filename="doom_imp_corpse.png" /></items>
+    </ba>
+    <ba n="doomImpWalk_1" f="12" ks="1,5,9" id="926202">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk_d1.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk2_d1.png" />
+      </items>
+    </ba>
+    <ba n="doomImpWalk_2" f="12" ks="1,5,9" id="926203">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk_d2.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk2_d2.png" />
+      </items>
+    </ba>
+    <ba n="doomImpWalk_6" f="12" ks="1,5,9" id="926204">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk_d6.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk2_d6.png" />
+      </items>
+    </ba>
+    <ba n="doomImpWalk_7" f="12" ks="1,5,9" id="926205">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk_d7.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk2_d7.png" />
+      </items>
+    </ba>
+    <ba n="doomImpWalk_8" f="12" ks="1,5,9" id="926206">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk_d8.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_walk2_d8.png" />
+      </items>
+    </ba>
+    <ba n="doomImpMelee_1" f="15" ks="1,4,8" id="926207">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-4" y="-3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_melee_d1.png" /></items>
+    </ba>
+    <ba n="doomImpMelee_2" f="15" ks="1,4,8" id="926208">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="-4" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_melee_d2.png" /></items>
+    </ba>
+    <ba n="doomImpMelee_6" f="15" ks="1,4,8" id="926209">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="5" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_melee_d6.png" /></items>
+    </ba>
+    <ba n="doomImpMelee_7" f="15" ks="1,4,8" id="926210">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-4" y="3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_melee_d7.png" /></items>
+    </ba>
+    <ba n="doomImpMelee_8" f="15" ks="1,4,8" id="926211">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="4" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_melee_d8.png" /></items>
+    </ba>
+
+    <!-- ==================== PINKY DEMON (926220 - 926231) ==================== -->
+    <ba n="doomPinkyDatasheet" f="30" ks="1" id="926220">
+      <bones><b id="0"><pos><p f="1" x="0" y="18" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_datasheet.png" /></items>
+    </ba>
+    <ba n="doomPinkyCorpse" f="30" ks="1" id="926221">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="2" sx="1" sy="1" r="0" filename="doom_pinky_corpse.png" /></items>
+    </ba>
+    <ba n="doomPinkyWalk_1" f="14" ks="1,5,9" id="926222">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk_d1.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk2_d1.png" />
+      </items>
+    </ba>
+    <ba n="doomPinkyWalk_2" f="14" ks="1,5,9" id="926223">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk_d2.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk2_d2.png" />
+      </items>
+    </ba>
+    <ba n="doomPinkyWalk_6" f="14" ks="1,5,9" id="926224">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk_d6.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk2_d6.png" />
+      </items>
+    </ba>
+    <ba n="doomPinkyWalk_7" f="14" ks="1,5,9" id="926225">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk_d7.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk2_d7.png" />
+      </items>
+    </ba>
+    <ba n="doomPinkyWalk_8" f="14" ks="1,5,9" id="926226">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="3" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk_d8.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_walk2_d8.png" />
+      </items>
+    </ba>
+    <ba n="doomPinkyMelee_1" f="16" ks="1,4,8" id="926227">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-6" y="-4" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_melee_d1.png" /></items>
+    </ba>
+    <ba n="doomPinkyMelee_2" f="16" ks="1,4,8" id="926228">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="-6" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_melee_d2.png" /></items>
+    </ba>
+    <ba n="doomPinkyMelee_6" f="16" ks="1,4,8" id="926229">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="6" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_melee_d6.png" /></items>
+    </ba>
+    <ba n="doomPinkyMelee_7" f="16" ks="1,4,8" id="926230">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-6" y="4" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_melee_d7.png" /></items>
+    </ba>
+    <ba n="doomPinkyMelee_8" f="16" ks="1,4,8" id="926231">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="6" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_pinky_melee_d8.png" /></items>
+    </ba>
+
+    <!-- ==================== CACODEMON (926240 - 926251) ==================== -->
+    <ba n="doomCacoDatasheet" f="30" ks="1" id="926240">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_datasheet.png" /></items>
+    </ba>
+    <ba n="doomCacoCorpse" f="30" ks="1" id="926241">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="2" sx="1" sy="1" r="0" filename="doom_caco_corpse.png" /></items>
+    </ba>
+    <ba n="doomCacoWalk_1" f="10" ks="1,5,9" id="926242">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="4" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk_d1.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk2_d1.png" />
+      </items>
+    </ba>
+    <ba n="doomCacoWalk_2" f="10" ks="1,5,9" id="926243">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="4" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk_d2.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk2_d2.png" />
+      </items>
+    </ba>
+    <ba n="doomCacoWalk_6" f="10" ks="1,5,9" id="926244">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="4" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk_d6.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk2_d6.png" />
+      </items>
+    </ba>
+    <ba n="doomCacoWalk_7" f="10" ks="1,5,9" id="926245">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="4" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk_d7.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk2_d7.png" />
+      </items>
+    </ba>
+    <ba n="doomCacoWalk_8" f="10" ks="1,5,9" id="926246">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="4" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk_d8.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_walk2_d8.png" />
+      </items>
+    </ba>
+    <ba n="doomCacoMelee_1" f="15" ks="1,4,8" id="926247">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-4" y="-3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_melee_d1.png" /></items>
+    </ba>
+    <ba n="doomCacoMelee_2" f="15" ks="1,4,8" id="926248">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="-4" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_melee_d2.png" /></items>
+    </ba>
+    <ba n="doomCacoMelee_6" f="15" ks="1,4,8" id="926249">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="5" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_melee_d6.png" /></items>
+    </ba>
+    <ba n="doomCacoMelee_7" f="15" ks="1,4,8" id="926250">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-4" y="3" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_melee_d7.png" /></items>
+    </ba>
+    <ba n="doomCacoMelee_8" f="15" ks="1,4,8" id="926251">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="4" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_melee_d8.png" /></items>
+    </ba>
+
+    <!-- ==================== BARON OF HELL (926260 - 926271) ==================== -->
+    <ba n="doomBaronDatasheet" f="30" ks="1" id="926260">
+      <bones><b id="0"><pos><p f="1" x="0" y="22" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_datasheet.png" /></items>
+    </ba>
+    <ba n="doomBaronCorpse" f="30" ks="1" id="926261">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="2" sx="1" sy="1" r="0" filename="doom_baron_corpse.png" /></items>
+    </ba>
+    <ba n="doomBaronWalk_1" f="11" ks="1,5,9" id="926262">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk_d1.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk2_d1.png" />
+      </items>
+    </ba>
+    <ba n="doomBaronWalk_2" f="11" ks="1,5,9" id="926263">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk_d2.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk2_d2.png" />
+      </items>
+    </ba>
+    <ba n="doomBaronWalk_6" f="11" ks="1,5,9" id="926264">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk_d6.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk2_d6.png" />
+      </items>
+    </ba>
+    <ba n="doomBaronWalk_7" f="11" ks="1,5,9" id="926265">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk_d7.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk2_d7.png" />
+      </items>
+    </ba>
+    <ba n="doomBaronWalk_8" f="11" ks="1,5,9" id="926266">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="5" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items>
+        <assetPos vf="1:1,5:0,9:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk_d8.png" />
+        <assetPos vf="1:0,5:1,9:0" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_walk2_d8.png" />
+      </items>
+    </ba>
+    <ba n="doomBaronMelee_1" f="14" ks="1,4,8" id="926267">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-5" y="-4" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_melee_d1.png" /></items>
+    </ba>
+    <ba n="doomBaronMelee_2" f="14" ks="1,4,8" id="926268">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="-5" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_melee_d2.png" /></items>
+    </ba>
+    <ba n="doomBaronMelee_6" f="14" ks="1,4,8" id="926269">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="5" y="0" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_melee_d6.png" /></items>
+    </ba>
+    <ba n="doomBaronMelee_7" f="14" ks="1,4,8" id="926270">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="-5" y="4" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_melee_d7.png" /></items>
+    </ba>
+    <ba n="doomBaronMelee_8" f="14" ks="1,4,8" id="926271">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="4" x="0" y="5" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_melee_d8.png" /></items>
+    </ba>
+
+    <!-- ==================== HELL GORE NEST & PROJECTILES (926280 - 926286) ==================== -->
+    <ba n="doomGoreNestDatasheet" f="30" ks="1" id="926280">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_gorenest_datasheet.png" /></items>
+    </ba>
+    <ba n="doomGoreNestIdle" f="12" ks="1,7,13" id="926281">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /><p f="7" x="0" y="21" sx="1.03" sy="1.03" r="0" col="-1" /><p f="13" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_gorenest_idle.png" /></items>
+    </ba>
+    <ba n="doomGoreNestFullLit" f="12" ks="1,7,13" id="926282">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /><p f="7" x="0" y="21" sx="1.05" sy="1.05" r="0" col="-1" /><p f="13" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_gorenest_lit.png" /></items>
+    </ba>
+    <ba n="doomGoreNestCorpse" f="30" ks="1" id="926283">
+      <bones><b id="0"><pos><p f="1" x="0" y="6" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_gorenest_corpse.png" /></items>
+    </ba>
+
+    <ba n="impFireballProj" f="30" ks="1" id="926284">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_imp_fireball.png" /></items>
+    </ba>
+    <ba n="cacoPlasmaProj" f="30" ks="1" id="926285">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_caco_plasma.png" /></items>
+    </ba>
+    <ba n="baronPlasmaProj" f="30" ks="1" id="926286">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_baron_plasma.png" /></items>
+    </ba>
+
+    <!-- ==================== PORTAL INTER-NAVES DO INFERNO & ORBE ESPACIAL (926287 - 926292) ==================== -->
+    <ba n="doomHellPortalDatasheet" f="30" ks="1" id="926287">
+      <bones><b id="0"><pos><p f="1" x="0" y="20" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hellportal_datasheet.png" /></items>
+    </ba>
+    <ba n="doomHellPortalIdle" f="14" ks="1,7,13" id="926288">
+      <bones><b id="0"><pos><p f="1" x="0" y="22" sx="1" sy="1" r="0" col="-1" /><p f="7" x="0" y="24" sx="1.05" sy="1.05" r="0" col="-1" /><p f="13" x="0" y="22" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hellportal_idle.png" /></items>
+    </ba>
+    <ba n="doomHellPortalFullLit" f="14" ks="1,7,13" id="926289">
+      <bones><b id="0"><pos><p f="1" x="0" y="22" sx="1" sy="1" r="0" col="-1" /><p f="7" x="0" y="24" sx="1.08" sy="1.08" r="0" col="-1" /><p f="13" x="0" y="22" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hellportal_lit.png" /></items>
+    </ba>
+    <ba n="doomHellPortalCorpse" f="30" ks="1" id="926290">
+      <bones><b id="0"><pos><p f="1" x="0" y="6" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hellportal_corpse.png" /></items>
+    </ba>
+    <ba n="hellRiftSpaceOrb" f="30" ks="1" id="926291">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hellrift_space_orb.png" /></items>
+    </ba>
+    <ba n="hellRiftTacticalIcon" f="30" ks="1" id="926292">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hellrift_tactical.png" /></items>
+    </ba>
+
+    <!-- ==================== ELEMENTOS DE INFESTAÇÃO INFERNAL A BORDO (926293 - 926296) ==================== -->
+    <ba n="doomHellPentagram" f="16" ks="1,9,17" id="926293">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1.03" sy="1.03" r="0" col="-1" /><p f="17" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_pentagram.png" /></items>
+    </ba>
+    <ba n="doomHellPentagramLit" f="16" ks="1,9,17" id="926294">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1.05" sy="1.05" r="0" col="-1" /><p f="17" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_pentagram_lit.png" /></items>
+    </ba>
+    <ba n="doomHellTotem" f="14" ks="1,8,15" id="926295">
+      <bones><b id="0"><pos><p f="1" x="0" y="14" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="15" sx="1.02" sy="1.02" r="0" col="-1" /><p f="15" x="0" y="14" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_totem.png" /></items>
+    </ba>
+    <ba n="doomHellTotemLit" f="14" ks="1,8,15" id="926296">
+      <bones><b id="0"><pos><p f="1" x="0" y="14" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="15" sx="1.04" sy="1.04" r="0" col="-1" /><p f="15" x="0" y="14" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_totem_lit.png" /></items>
+    </ba>
+    <ba n="doomHellFloorMagma" f="18" ks="1,10,19" id="926297">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="10" x="0" y="0" sx="1.02" sy="1.02" r="0" col="-1" /><p f="19" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_floor_magma.png" /></items>
+    </ba>
+    <ba n="doomHellFloorMagmaLit" f="18" ks="1,10,19" id="926298">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="10" x="0" y="0" sx="1.05" sy="1.05" r="0" col="-1" /><p f="19" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_floor_magma_lit.png" /></items>
+    </ba>
+    <ba n="doomHellFloorFlesh" f="16" ks="1,9,17" id="926299">
+      <bones><b id="0"><pos><p f="1" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="2" sx="1.03" sy="1.03" r="0" col="-1" /><p f="17" x="0" y="2" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_floor_flesh.png" /></items>
+    </ba>
+    <ba n="doomHellFloorFleshLit" f="16" ks="1,9,17" id="926300">
+      <bones><b id="0"><pos><p f="1" x="0" y="2" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="2" sx="1.05" sy="1.05" r="0" col="-1" /><p f="17" x="0" y="2" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_floor_flesh_lit.png" /></items>
+    </ba>
+    <ba n="doomHellFloorRunes" f="16" ks="1,9,17" id="926301">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1.02" sy="1.02" r="0" col="-1" /><p f="17" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_floor_runes.png" /></items>
+    </ba>
+    <ba n="doomHellFloorRunesLit" f="16" ks="1,9,17" id="926302">
+      <bones><b id="0"><pos><p f="1" x="0" y="0" sx="1" sy="1" r="0" col="-1" /><p f="9" x="0" y="0" sx="1.05" sy="1.05" r="0" col="-1" /><p f="17" x="0" y="0" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_floor_runes_lit.png" /></items>
+    </ba>
+    <ba n="doomHellBrazier" f="14" ks="1,8,15" id="926303">
+      <bones><b id="0"><pos><p f="1" x="0" y="14" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="15" sx="1.02" sy="1.02" r="0" col="-1" /><p f="15" x="0" y="14" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_brazier.png" /></items>
+    </ba>
+    <ba n="doomHellBrazierLit" f="14" ks="1,8,15" id="926304">
+      <bones><b id="0"><pos><p f="1" x="0" y="14" sx="1" sy="1" r="0" col="-1" /><p f="8" x="0" y="15" sx="1.06" sy="1.06" r="0" col="-1" /><p f="15" x="0" y="14" sx="1" sy="1" r="0" col="-1" /></pos></b></bones>
+      <items><assetPos vf="1:1" bi="0" x="0" y="0" sx="1" sy="1" r="0" filename="doom_hell_brazier_lit.png" /></items>
+    </ba>
+  </animations>
+</AllAnimations>

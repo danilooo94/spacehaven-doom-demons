@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mod>
+  <name>DOOM: Hell Invasion (Infestação Infernal &amp; Portais Inter-Naves)</name>
+  <author>Dan</author>
+  <version>1.1.0</version>
+  <minimumLoaderVersion>0.12.5</minimumLoaderVersion>
+  <gameVersions>
+    <v>1.0.4</v>
+    <v>1.0.4_steam_4</v>
+  </gameVersions>
+  <modid>926000</modid>
+  <description>Adiciona as Legiões Demoníacas de DOOM e um sistema vivo de INFESTAÇÃO INFERNAL CONTAGIOSA ENTRE NAVES em Space Haven, coexistindo com os Aliens e trazendo 6 entidades demoníacas customizadas, projéteis em tempo real, visão interna das naves infestadas e espólios de Energia Argent!
+
+• INFESTAÇÃO INFERNAL VIVA &amp; PROPAGAÇÃO POR PORTAIS ENTRE NAVES:
+  - Naves abandonadas (Derelicts) e até naves NPC ativas podem abrigar uma INFESTAÇÃO INFERNAL ancorada por um GORE NEST (Ninho Infernal), revelando a batalha interna em tempo real!
+  - CONTÁGIO INTER-NAVES: Enquanto um Gore Nest estiver vivo em uma nave infestada, ele canaliza energia Argent e dispara Orbes de Fenda pelo espaço contra OUTRAS NAVES do setor (NPCs, Derelicts limpos ou a sua nave!), abrindo um PORTAL DO INFERNO lá dentro sem despressurizar o casco!
+  - EVOLUÇÃO &amp; QUEDA DE NAVES: Se a tripulação da nave atingida não destruir o Portal do Inferno a tempo (50s padrão) ou for exterminada, o Portal amadurece em um NOVO GORE NEST, convertendo a nave conquistada em mais uma Nave Infestada capaz de abrir portais para o resto do setor!
+
+• ELENCO COMPLETO DO DOOM + LOOT ARGENT:
+  - IMP (garras + bola de fogo), PINKY DEMON (investida Bull-Rush), CACODEMON (flutuante + relâmpago rubro), BARON OF HELL (chefe 340 HP + plasma esmeralda), PORTAL DO INFERNO (vórtice dimensional) e GORE NEST (altar de infestação)!
+  - Matar demônios e fechar Portais/Gore Nests dropa Hyperium, Energium, Células/Hastes/Blocos de Energia, Hyperfuel e Biomassa!</description>
+  <jars>
+    <jar>DoomHellInvasion.jar</jar>
+  </jars>
+  <config>
+    <var default="===============" value="" name="{Separator}">=====================================================================</var>
+    <var default="===============" value="" name="{Separator}">Infestação Infernal em Naves &amp; Coexistência com Aliens</var>
+    <var default="38" value="38" name="{ConvertAlienDerelictChance}">% de Derelicts com Aliens que viram Infestação do DOOM [Padrão=38]</var>
+    <var default="32" value="32" name="{EmptyDerelictHellChance}">% de Derelicts vazios inexplorados que começam com Gore Nest [Padrão=32]</var>
+    <var default="4" value="4" name="{NpcShipInfestationChance}">% de naves NPC ocupadas no setor que começam com surto infernal a bordo [Padrão=4]</var>
+    <var default="7" value="7" name="{MaxDemonsPerGoreNest}">Limite máximo de demônios simultâneos por nave infestada [Padrão=7]</var>
+    <var default="===============" value="" name="{Separator}">=====================================================================</var>
+    <var default="===============" value="" name="{Separator}">Propagação de Portais Entre Naves (Contágio Infernal)</var>
+    <var default="150" value="150" name="{CrossShipPortalIntervalSec}">Tempo médio (segundos) para uma Nave Infestada lançar Portal em outra nave (0=Desativar) [Padrão=150]</var>
+    <var default="50" value="50" name="{PortalToGoreNestSec}">Segundos para um Portal do Inferno aberto evoluir em um novo Gore Nest se não for destruído [Padrão=50]</var>
+    <var default="8" value="8" name="{OccupiedNpcPortalChance}">% de chance de um Portal Inter-Naves invadir uma nave NPC já ocupada [Padrão=8]</var>
+    <var default="1" value="1" name="{AllowPortalsToPlayerShip}">Permitir que Naves Infestadas também possam abrir Portais na sua nave (1=Sim, 0=Não) [Padrão=1]</var>
+    <var default="5" value="5" name="{PlayerShipPortalWeight}">% de chance de um Portal Inter-Naves invadir a sua nave quando permitido [Padrão=5]</var>
+    <var default="420" value="420" name="{HellRiftIntervalSec}">Intervalo (segundos) de Fendas Espontâneas caso não haja Gore Nest no setor (0=Só de Naves Infestadas) [Padrão=420]</var>
+    <var default="1" value="1" name="{EnableDemonFireballs}">Imp, Cacodemon e Baron disparam bolas de fogo e plasma à distância (1=Sim, 0=Não) [Padrão=1]</var>
+    <var default="1" value="1" name="{EnableArgentLootDrops}">Dropar espólios de Energia Argent ao eliminar demônios, Portais e Gore Nests (1=Sim, 0=Não) [Padrão=1]</var>
+  </config>
+</mod>

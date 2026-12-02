@@ -1,0 +1,773 @@
+<data>
+  <PersonalitySettings>
+    <!-- Imp Infernal (~115 HP total) -->
+    <settings id="926021" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="15" />
+        <l type="MonsterEnergy" change="80" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="45" /></minRates>
+      <attributes />
+    </settings>
+
+    <!-- Pinky Demon (~185 HP total) -->
+    <settings id="926022" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="85" />
+        <l type="MonsterEnergy" change="170" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="60" /></minRates>
+      <attributes />
+    </settings>
+
+    <!-- Cacodemon (~210 HP total) -->
+    <settings id="926023" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="110" />
+        <l type="MonsterEnergy" change="160" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="55" /></minRates>
+      <attributes />
+    </settings>
+
+    <!-- Baron of Hell (~340 HP total) -->
+    <settings id="926024" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="240" />
+        <l type="MonsterEnergy" change="260" />
+      </minMoods>
+      <minRates><l type="RecoverRate" change="80" /></minRates>
+      <attributes />
+    </settings>
+
+    <!-- Hell Gore Nest (~280 HP total) -->
+    <settings id="926025" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="180" />
+      </minMoods>
+      <minRates />
+      <attributes />
+    </settings>
+
+    <!-- Hell Rift Portal (~165 HP total) -->
+    <settings id="926026" attributePoints="0">
+      <social><bubbles /><emoticons /><topics /></social>
+      <minMoods>
+        <l type="Health" change="65" />
+      </minMoods>
+      <minRates />
+      <attributes />
+    </settings>
+  </PersonalitySettings>
+
+  <CharacterCondition>
+    <!-- Queimadura de Fogo Infernal / Energia Argent -->
+    <condition id="926035" meta="Non" color="Negative" stackable="true" onlyOne="false" displayOnScreen="true" addToLog="true">
+      <name tid="926106" />
+      <desc tid="926107" />
+      <applicableTo h="1" />
+      <recoverability combatHeals="false">
+        <healOneLevel useRecoveryRate="true" timeUnit="22.0" />
+      </recoverability>
+      <limit limit="6" />
+      <moodAffects>
+        <l type="Health" change="0">
+          <range min="-8" max="-4" />
+        </l>
+        <l type="Mood" change="-12" />
+      </moodAffects>
+      <rateAffects>
+        <l type="Accuracy" change="-12" />
+        <l type="WorkSpeed" change="-10" />
+      </rateAffects>
+      <capabilityAffects>
+        <l type="CouldRestInMedical" setTo="True" />
+      </capabilityAffects>
+      <charIcons>
+        <l i="21" />
+      </charIcons>
+    </condition>
+  </CharacterCondition>
+
+  <Explosion>
+    <!-- Impacto Espacial do Orbe de Fenda Infernal Inter-Naves (ZERO dano ao casco, abre um Portal do Inferno a bordo!) -->
+    <explosion type="Roof" id="926030">
+      <levels>
+        <l damageTier="LightFurniture" shieldDamage="0" hullDamage="0" ftlDamage="0" facilityDamage="0.0" microBreachChance="0" shieldPenetrationBonus="100" levels="1">
+          <roofExpPackage id="3692" />
+          <floorExplosion id="0" />
+        </l>
+      </levels>
+    </explosion>
+
+    <!-- Bola de Fogo do Imp (ZERO dano estrutural ao casco/paredes!) -->
+    <explosion type="Floor" id="926031" oxygenConsume="2" heightExpThres="2">
+      <levels>
+        <l levels="1">
+          <damageTypes>
+            <l type="Person" damageType="Hot">
+              <level min="1" max="3" />
+              <condition condition="926035" />
+            </l>
+          </damageTypes>
+          <floorExpPackage id="2162" />
+          <roofExpPackage id="0" />
+        </l>
+      </levels>
+    </explosion>
+
+    <!-- Orbe de Relâmpago Carmesim do Cacodemon (ZERO dano estrutural!) -->
+    <explosion type="Floor" id="926032" oxygenConsume="4" heightExpThres="2">
+      <levels>
+        <l levels="1">
+          <damageTypes>
+            <l type="Person" damageType="ElectricShock">
+              <level min="2" max="4" />
+              <condition condition="926035" />
+            </l>
+          </damageTypes>
+          <floorExpPackage id="2209" />
+          <roofExpPackage id="0" />
+        </l>
+      </levels>
+    </explosion>
+
+    <!-- Plasma Esmeralda Infernal do Baron of Hell (ZERO dano estrutural!) -->
+    <explosion type="Floor" id="926033" oxygenConsume="6" heightExpThres="2">
+      <levels>
+        <l levels="1">
+          <damageTypes>
+            <l type="Person" damageType="Laser">
+              <level min="3" max="6" />
+              <condition condition="926035" />
+            </l>
+          </damageTypes>
+          <floorExpPackage id="2210" />
+          <roofExpPackage id="0" />
+        </l>
+      </levels>
+    </explosion>
+  </Explosion>
+
+  <Monster>
+    <!-- 1) DOOM IMP (cid=926011) - Rápido + Garras + Bola de Fogo Infernal -->
+    <monster cid="926011" freeAnimationSpeed="false" barOffY="38" corpseRation="35" corpseItem="1955" entitySpeed="1.40" carrySpeed="1.0" animationSpeed="1.0">
+      <monsterName tid="926101" />
+      <datasheetAnim aid="doomImpDatasheet" />
+      <tasks>
+        <l task="Walk">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomImpWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomImpWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomImpWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomImpWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomImpWalk_8" /></l>
+          </action>
+          <idle>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomImpWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomImpWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomImpWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomImpWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomImpWalk_8" /></l>
+          </idle>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="doomImpCorpse" /></l>
+          </action>
+        </l>
+        <l task="Melee">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomImpMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomImpMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomImpMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomImpMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomImpMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="SitCry">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomImpWalk_1" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+      </tasks>
+      <damageTypes>
+        <l type="Person" damageType="Bite">
+          <level min="2" max="3" />
+          <condition condition="1003" />
+        </l>
+        <l type="Item">
+          <range min="2" max="6" />
+        </l>
+      </damageTypes>
+      <monsterPersonality settingsFrom="926021" />
+      <monsterType type="Monster1" />
+      <deathEffect effect="2036" />
+      <carryOffsets />
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+        <l type="MonsterEnergy" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 2) PINKY DEMON (cid=926012) - Investida Bull-Rush em Alta Velocidade -->
+    <monster cid="926012" freeAnimationSpeed="true" barOffY="44" corpseRation="45" corpseItem="3077" entitySpeed="1.15" carrySpeed="0.8" animationSpeed="1.0">
+      <monsterName tid="926102" />
+      <datasheetAnim aid="doomPinkyDatasheet" />
+      <tasks>
+        <l task="Walk">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomPinkyWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomPinkyWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomPinkyWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomPinkyWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomPinkyWalk_8" /></l>
+          </action>
+          <idle>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomPinkyWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomPinkyWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomPinkyWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomPinkyWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomPinkyWalk_8" /></l>
+          </idle>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="Single" dir="D1" useFlipped="true"><animation aid="doomPinkyCorpse" /></l>
+          </action>
+        </l>
+        <l task="MakeCocoon">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomPinkyMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomPinkyMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomPinkyMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomPinkyMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomPinkyMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Carry">
+          <action>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D1" useFlipped="true"><animation aid="doomPinkyWalk_1" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D7" useFlipped="true"><animation aid="doomPinkyWalk_7" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D2" useFlipped="true"><animation aid="doomPinkyWalk_2" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="true" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D6" useFlipped="true"><animation aid="doomPinkyWalk_6" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="10" inFront="true" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D8" useFlipped="true"><animation aid="doomPinkyWalk_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Melee">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomPinkyMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomPinkyMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomPinkyMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomPinkyMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomPinkyMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Attack1">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomPinkyMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomPinkyMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomPinkyMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomPinkyMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomPinkyMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Extra1">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomPinkyMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D7" useFlipped="true"><animation aid="doomPinkyMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D2" useFlipped="true"><animation aid="doomPinkyMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D6" useFlipped="true"><animation aid="doomPinkyMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D8" useFlipped="true"><animation aid="doomPinkyMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="SitCry">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="14" dir="D1" useFlipped="true"><animation aid="doomPinkyWalk_1" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+      </tasks>
+      <damageTypes>
+        <l type="Person" damageType="Bite">
+          <level min="3" max="5" />
+          <condition condition="2729" />
+        </l>
+        <l type="Item">
+          <range min="4" max="14" />
+        </l>
+      </damageTypes>
+      <monsterPersonality settingsFrom="926022" />
+      <monsterType type="Monster2">
+        <dash dashCooldown="7.5" entitySpeed="8.2" dashLength="14" dash="Attack1" dashPrepare="Extra1" />
+      </monsterType>
+      <deathEffect effect="2036" />
+      <carryOffsets>
+        <l dir="D1" x="0" y="0" /><l dir="D7" x="0" y="0" /><l dir="D2" x="0" y="0" /><l dir="D6" x="0" y="0" />
+        <l dir="D8" x="0" y="0" /><l dir="D3" x="0" y="0" /><l dir="D9" x="0" y="0" /><l dir="D4" x="0" y="0" />
+      </carryOffsets>
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+        <l type="MonsterEnergy" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 3) CACODEMON (cid=926013) - Esfera Flutuante Carmesim + Relâmpago de Plasma -->
+    <monster cid="926013" freeAnimationSpeed="false" barOffY="54" corpseRation="50" corpseItem="3077" entitySpeed="0.95" carrySpeed="0.8" animationSpeed="1.0">
+      <monsterName tid="926103" />
+      <datasheetAnim aid="doomCacoDatasheet" />
+      <tasks>
+        <l task="Walk">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D1" useFlipped="true"><animation aid="doomCacoWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D7" useFlipped="true"><animation aid="doomCacoWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D2" useFlipped="true"><animation aid="doomCacoWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D6" useFlipped="true"><animation aid="doomCacoWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D8" useFlipped="true"><animation aid="doomCacoWalk_8" /></l>
+          </action>
+          <idle>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D1" useFlipped="true"><animation aid="doomCacoWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D7" useFlipped="true"><animation aid="doomCacoWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D2" useFlipped="true"><animation aid="doomCacoWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D6" useFlipped="true"><animation aid="doomCacoWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D8" useFlipped="true"><animation aid="doomCacoWalk_8" /></l>
+          </idle>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="doomCacoCorpse" /></l>
+          </action>
+        </l>
+        <l task="Melee">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D1" useFlipped="true"><animation aid="doomCacoMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D7" useFlipped="true"><animation aid="doomCacoMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D2" useFlipped="true"><animation aid="doomCacoMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D6" useFlipped="true"><animation aid="doomCacoMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="22" dir="D8" useFlipped="true"><animation aid="doomCacoMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="SitCry">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="doomCacoWalk_1" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+      </tasks>
+      <damageTypes>
+        <l type="Person" damageType="Bite">
+          <level min="3" max="4" />
+          <condition condition="2729" />
+        </l>
+        <l type="Item">
+          <range min="3" max="10" />
+        </l>
+      </damageTypes>
+      <monsterPersonality settingsFrom="926023" />
+      <monsterType type="Monster1" />
+      <deathEffect effect="2036" />
+      <carryOffsets />
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+        <l type="MonsterEnergy" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 4) BARON OF HELL (cid=926014) - Lorde Pesado de Elite (340 HP + Plasma Verde Infernal) -->
+    <monster cid="926014" freeAnimationSpeed="true" barOffY="58" corpseRation="75" corpseItem="3712" entitySpeed="1.05" carrySpeed="0.8" animationSpeed="1.0">
+      <monsterName tid="926104" />
+      <datasheetAnim aid="doomBaronDatasheet" />
+      <tasks>
+        <l task="Walk">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="doomBaronWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="doomBaronWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="doomBaronWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="doomBaronWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="doomBaronWalk_8" /></l>
+          </action>
+          <idle>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="doomBaronWalk_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="doomBaronWalk_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="doomBaronWalk_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="doomBaronWalk_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="doomBaronWalk_8" /></l>
+          </idle>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="Single" dir="D1" useFlipped="true"><animation aid="doomBaronCorpse" /></l>
+          </action>
+        </l>
+        <l task="MakeCocoon">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="doomBaronMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="doomBaronMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="doomBaronMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="doomBaronMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="doomBaronMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Carry">
+          <action>
+            <l type="ItemSingleOffseted" offX="0" offY="14" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D1" useFlipped="true"><animation aid="doomBaronWalk_1" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="14" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D7" useFlipped="true"><animation aid="doomBaronWalk_7" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="14" inFront="false" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D2" useFlipped="true"><animation aid="doomBaronWalk_2" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="14" inFront="true" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D6" useFlipped="true"><animation aid="doomBaronWalk_6" /></l>
+            <l type="ItemSingleOffseted" offX="0" offY="14" inFront="true" leftArmInFront="false" leftBehindItem="false" rightArmInFront="false" rightBehindItem="false" dir="D8" useFlipped="true"><animation aid="doomBaronWalk_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Melee">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="doomBaronMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="doomBaronMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="doomBaronMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="doomBaronMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="doomBaronMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Attack1">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="doomBaronMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="doomBaronMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="doomBaronMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="doomBaronMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="doomBaronMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="Extra1">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="doomBaronMelee_1" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D7" useFlipped="true"><animation aid="doomBaronMelee_7" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D2" useFlipped="true"><animation aid="doomBaronMelee_2" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D6" useFlipped="true"><animation aid="doomBaronMelee_6" /></l>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D8" useFlipped="true"><animation aid="doomBaronMelee_8" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+        <l task="SitCry">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="18" dir="D1" useFlipped="true"><animation aid="doomBaronWalk_1" /></l>
+          </action>
+          <shadow aid="roundShadowCharacterLRG" />
+        </l>
+      </tasks>
+      <damageTypes>
+        <l type="Person" damageType="Bite">
+          <level min="4" max="7" />
+          <condition condition="2729" />
+        </l>
+        <l type="Item">
+          <range min="6" max="18" />
+        </l>
+      </damageTypes>
+      <monsterPersonality settingsFrom="926024" />
+      <monsterType type="Monster2">
+        <dash dashCooldown="11.0" entitySpeed="6.8" dashLength="12" dash="Attack1" dashPrepare="Extra1" />
+      </monsterType>
+      <deathEffect effect="2036" />
+      <carryOffsets>
+        <l dir="D1" x="0" y="0" /><l dir="D7" x="0" y="0" /><l dir="D2" x="0" y="0" /><l dir="D6" x="0" y="0" />
+        <l dir="D8" x="0" y="0" /><l dir="D3" x="0" y="0" /><l dir="D9" x="0" y="0" /><l dir="D4" x="0" y="0" />
+      </carryOffsets>
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+        <l type="MonsterEnergy" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 5) HELL GORE NEST / PORTAL INFERNAL (cid=926015) - Corrompe o piso e invoca Demônios do DOOM -->
+    <monster cid="926015" freeAnimationSpeed="false" barOffY="58" corpseRation="85" corpseItem="3712" entitySpeed="1.0" carrySpeed="0.0" animationSpeed="1.0">
+      <monsterName tid="926105" />
+      <datasheetAnim aid="doomGoreNestDatasheet" />
+      <tasks>
+        <l task="Idle">
+          <action>
+            <l type="Single" dir="D1" useFlipped="true"><animation aid="doomGoreNestIdle" /></l>
+          </action>
+          <shadow aid="objectShadow1" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="doomGoreNestCorpse" /></l>
+          </action>
+        </l>
+      </tasks>
+      <damageTypes />
+      <monsterPersonality settingsFrom="926025" />
+      <monsterType type="Hive" maxMonster1="0" maxMonster2="0" maxWallCocoons="0" maxIdleEggs="0" maxDecoEggs="0">
+        <fullLit aid="doomGoreNestFullLit" />
+      </monsterType>
+      <deathEffect effect="2036" />
+      <carryOffsets />
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+
+    <!-- 6) HELL RIFT PORTAL / PORTAL DIMENSIONAL DO INFERNO (cid=926016) - Aberto por Naves Infestadas, evolui em Gore Nest se não destruído! -->
+    <monster cid="926016" freeAnimationSpeed="false" barOffY="56" corpseRation="60" corpseItem="3712" entitySpeed="1.0" carrySpeed="0.0" animationSpeed="1.0">
+      <monsterName tid="926108" />
+      <datasheetAnim aid="doomHellPortalDatasheet" />
+      <tasks>
+        <l task="Idle">
+          <action>
+            <l type="Single" dir="D1" useFlipped="true"><animation aid="doomHellPortalIdle" /></l>
+          </action>
+          <shadow aid="objectShadow1" />
+        </l>
+        <l task="Die">
+          <action>
+            <l type="SingleOffseted" offX="0" offY="4" dir="D1" useFlipped="true"><animation aid="doomHellPortalCorpse" /></l>
+          </action>
+        </l>
+      </tasks>
+      <damageTypes />
+      <monsterPersonality settingsFrom="926026" />
+      <monsterType type="Hive" maxMonster1="0" maxMonster2="0" maxWallCocoons="0" maxIdleEggs="0" maxDecoEggs="0">
+        <fullLit aid="doomHellPortalFullLit" />
+      </monsterType>
+      <deathEffect effect="2194" />
+      <carryOffsets />
+      <dockOffsets />
+      <generalProperties>
+        <l type="Health" v="100" />
+      </generalProperties>
+      <damageTakenEffects />
+    </monster>
+  </Monster>
+
+  <Element>
+    <!-- 1) SELO PENTAGRAMA INFERNAL NO PISO + LUZ CARMESIM SEM ENERGIA (mid=926040) -->
+    <me mid="926040" ec="2" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="true" renderOnFloorPartially="false" noMoveDismantle="true" cannotBeSelected="true" walkGridCost="0" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="doomHellPentagram" flx="false" />
+                <r90 aid="doomHellPentagram" flx="false" />
+                <r180 aid="doomHellPentagram" flx="false" />
+                <r270 aid="doomHellPentagram" flx="false" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="doomHellPentagramLit" flx="false" />
+              <r90 aid="doomHellPentagramLit" flx="false" />
+              <r180 aid="doomHellPentagramLit" flx="false" />
+              <r270 aid="doomHellPentagramLit" flx="false" />
+            </additionaFullLit>
+          </element>
+        </l>
+        <l type="Light" eid="2" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" playAnimation="false" walkGridCost="0" lightValue="None">
+            <definedStates>
+              <l state="Standby">
+                <light skipCenter="false" powerTier="None" color="a81814fe">
+                  <offset x="0" y="0" />
+                  <second color="ff6a18fe" ratio="0.38" dimming="80" />
+                  <flood distance="6" brightness="335" />
+                </light>
+              </l>
+            </definedStates>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 2) TOTEM DE CRÂNIO E ENXOFRE DO INFERNO DESTRUTÍVEL + LUZ CARMESIM (mid=926041) -->
+    <me mid="926041" ec="2" costGroup="1433" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="false" renderOnFloorPartially="false" noMoveDismantle="false" cannotBeSelected="false" walkGridCost="100" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="doomHellTotem" flx="false" />
+                <r90 aid="doomHellTotem" flx="false" />
+                <r180 aid="doomHellTotem" flx="false" />
+                <r270 aid="doomHellTotem" flx="false" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="doomHellTotemLit" flx="false" />
+              <r90 aid="doomHellTotemLit" flx="false" />
+              <r180 aid="doomHellTotemLit" flx="false" />
+              <r270 aid="doomHellTotemLit" flx="false" />
+            </additionaFullLit>
+            <destruction noRubble="true">
+              <effect effect="2036" />
+            </destruction>
+          </element>
+        </l>
+        <l type="Light" eid="2" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" playAnimation="false" walkGridCost="0" lightValue="None">
+            <definedStates>
+              <l state="Standby">
+                <light skipCenter="false" powerTier="None" color="961614fe">
+                  <offset x="0" y="0" />
+                  <second color="ff741cfe" ratio="0.35" dimming="85" />
+                  <flood distance="5" brightness="300" />
+                </light>
+              </l>
+            </definedStates>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 3) FISSURAS DE MAGMA E BASALTO DO INFERNO NO PISO (mid=926042) -->
+    <me mid="926042" ec="1" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="true" renderOnFloorPartially="false" noMoveDismantle="true" cannotBeSelected="true" walkGridCost="0" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="doomHellFloorMagma" flx="false" />
+                <r90 aid="doomHellFloorMagma" flx="true" />
+                <r180 aid="doomHellFloorMagma" flx="false" />
+                <r270 aid="doomHellFloorMagma" flx="true" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="doomHellFloorMagmaLit" flx="false" />
+              <r90 aid="doomHellFloorMagmaLit" flx="true" />
+              <r180 aid="doomHellFloorMagmaLit" flx="false" />
+              <r270 aid="doomHellFloorMagmaLit" flx="true" />
+            </additionaFullLit>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 4) TAPETE DE CARNE, VEIAS E COSTELAS DO GORE NEST NO PISO (mid=926043) -->
+    <me mid="926043" ec="1" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="true" renderOnFloorPartially="false" noMoveDismantle="true" cannotBeSelected="true" walkGridCost="0" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="doomHellFloorFlesh" flx="false" />
+                <r90 aid="doomHellFloorFlesh" flx="true" />
+                <r180 aid="doomHellFloorFlesh" flx="false" />
+                <r270 aid="doomHellFloorFlesh" flx="true" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="doomHellFloorFleshLit" flx="false" />
+              <r90 aid="doomHellFloorFleshLit" flx="true" />
+              <r180 aid="doomHellFloorFleshLit" flx="false" />
+              <r270 aid="doomHellFloorFleshLit" flx="true" />
+            </additionaFullLit>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 5) SELO DE SANGUE E RUNAS DEMONÍACAS NO PISO (mid=926044) -->
+    <me mid="926044" ec="1" costGroup="0" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="true" renderOnFloorPartially="false" noMoveDismantle="true" cannotBeSelected="true" walkGridCost="0" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="doomHellFloorRunes" flx="false" />
+                <r90 aid="doomHellFloorRunes" flx="false" />
+                <r180 aid="doomHellFloorRunes" flx="false" />
+                <r270 aid="doomHellFloorRunes" flx="false" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="doomHellFloorRunesLit" flx="false" />
+              <r90 aid="doomHellFloorRunesLit" flx="false" />
+              <r180 aid="doomHellFloorRunesLit" flx="false" />
+              <r270 aid="doomHellFloorRunesLit" flx="false" />
+            </additionaFullLit>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+
+    <!-- 6) ALTAR / PIRA DE FOGO DO INFERNO EM OBSIDIANA E OSSOS (mid=926045) -->
+    <me mid="926045" ec="2" costGroup="1433" offsetRot="R0" nonSymmetrical="false" alternateY="false">
+      <data>
+        <l type="Object" eid="1" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" renderOnFloor="false" renderOnFloorPartially="false" noMoveDismantle="false" cannotBeSelected="false" walkGridCost="100" lightValue="Low">
+            <definedStates>
+              <l state="Standby" playAnimation="true">
+                <r0 aid="doomHellBrazier" flx="false" />
+                <r90 aid="doomHellBrazier" flx="false" />
+                <r180 aid="doomHellBrazier" flx="false" />
+                <r270 aid="doomHellBrazier" flx="false" />
+              </l>
+            </definedStates>
+            <additionaFullLit x="0" y="0" mirX="0" mirY="0" atNoPower="true" atStandby="true" atInuse="true">
+              <r0 aid="doomHellBrazierLit" flx="false" />
+              <r90 aid="doomHellBrazierLit" flx="false" />
+              <r180 aid="doomHellBrazierLit" flx="false" />
+              <r270 aid="doomHellBrazierLit" flx="false" />
+            </additionaFullLit>
+            <destruction noRubble="true">
+              <effect effect="2194" />
+            </destruction>
+          </element>
+        </l>
+        <l type="Light" eid="2" gridOffX="0" gridOffY="0" layer="0">
+          <element id="0" playAnimation="false" walkGridCost="0" lightValue="None">
+            <definedStates>
+              <l state="Standby">
+                <light skipCenter="false" powerTier="None" color="c82612fe">
+                  <offset x="0" y="0" />
+                  <second color="ffa826fe" ratio="0.42" dimming="75" />
+                  <flood distance="6" brightness="350" />
+                </light>
+              </l>
+            </definedStates>
+          </element>
+        </l>
+      </data>
+      <linked />
+      <events />
+    </me>
+  </Element>
+</data>
